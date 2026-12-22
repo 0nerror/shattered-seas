@@ -42,3 +42,9 @@ Drag to look round; scroll or pinch to zoom. On a phone or tablet, use the on-sc
 ## Code
 
 The whole game is in `index.html`: styles first, then the page, then one JavaScript module.
+
+## License
+
+Free to play, use, copy, share and change, for anything noncommercial. **You may not sell the game or use it to make money.** If you share a copy, include the license or a link to it, and keep the copyright notice.
+
+Copyright 2026 0nerror. [PolyForm Noncommercial License 1.0.0](LICENSE.txt). The three.js library (MIT License) and the web fonts (free licenses, from Google Fonts) are other people's work, loaded from the web, and are not covered by this license.
