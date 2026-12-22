@@ -1,5 +1,11 @@
 # Shattered Seas
 
+Free 3D fantasy sailing and trading game in your browser. Buy low and sell high between elf, dwarf and orc ports, fight corsairs and outrun the kraken.
+
+**[▶ Play Shattered Seas free in your browser](https://0nerror.github.io/shattered-seas/)**
+
+No download or install needed. Works on desktop and mobile browsers.
+
 A 3D fantasy merchant-sailing game that runs in the browser. Buy low, read the wind, and come home rich, in a world of humans, elves, dwarves, gnomes, orcs and corsairs.
 
 ## Play
